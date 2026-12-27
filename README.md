@@ -49,7 +49,7 @@ The notebook runs 15 leave-one-subject-out folds and saves results in `reproduct
 
 | File | Description |
 | --- | --- |
-| `model.ipynb` | Final MH Conv-LSTM DeepPPG architecture, training, evaluation, and visualization code |
+| `model_2021.ipynb` | Final MH Conv-LSTM DeepPPG architecture, training, evaluation, and visualization code |
 
 The original environment uses Python 3.7.10, TensorFlow/Keras 2.5.0, NumPy 1.19.5, pandas 1.1.5, and scikit-learn 0.22.2.post1. A CUDA-capable GPU is recommended for training.
 
